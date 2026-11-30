@@ -1,5 +1,6 @@
 ﻿import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import HomePage from "./pages/HomePage.jsx";
+import TicketPage from "./pages/TicketPage.jsx";
 
 function PlaceholderPage({ title }) {
   return (
@@ -21,7 +22,7 @@ export default function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route path="/ticket/:id" element={<PlaceholderPage title="Страница QR-билета" />} />
+        <Route path="/ticket/:id" element={<TicketPage />} />
         <Route path="/admin" element={<PlaceholderPage title="Админка оргов" />} />
         <Route path="/scanner" element={<PlaceholderPage title="Сканер QR на входе" />} />
         <Route path="*" element={<Navigate to="/" replace />} />
