@@ -8,10 +8,10 @@ export default function TicketBox({ quantity, setQuantity, pricePerTicket = 3000
     <section id="tickets" className="mx-auto max-w-4xl px-4 py-16">
       <div className="mb-6">
         <span className="text-xs font-bold tracking-widest text-[#FF5500] uppercase">
-          Вход на лайв
+          Билеты
         </span>
         <h2 className="mt-1 text-2xl font-black tracking-tight uppercase sm:text-3xl">
-          Билет в бар
+          Билет на концерт
         </h2>
       </div>
 
